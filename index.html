@@ -1448,12 +1448,53 @@
             el.classList.toggle("border-rose-400", !valid); err.classList.toggle("hidden", valid);
             return valid;
         }
-        function handleContactSubmit(event) {
-            event.preventDefault();
-            if (!validateContactField("c-name") || !validateContactField("c-email") || !validateContactField("c-message")) { showToast("Por favor completa los campos requeridos.", "error"); return; }
-            const name = document.getElementById("c-name").value.trim(), service = document.getElementById("c-service").value;
-            document.getElementById("contact-form").reset();
-            showToast(`¡Gracias, ${name}! Recibimos tu solicitud para "${service}".`, "success");
+
+        async function handleContactSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const btn = form.querySelector('button[type="submit"]');
+            const originalHTML = btn ? btn.innerHTML : "Enviar Solicitud";
+
+            const fields = form.querySelectorAll('input, select, textarea');
+            const data = {
+                _subject: "Nueva solicitud web — SciEnergia AI & Research",
+                _captcha: "false",
+                "Nombre completo": fields[0]?.value || "",
+                "Correo electrónico": fields[1]?.value || "",
+                "Universidad / Empresa": fields[2]?.value || "No especificada",
+                "Servicio o Curso de Interés": fields[3]?.value || "",
+                "Objetivo": fields[4]?.value || ""
+            };
+
+            if (btn) {
+                btn.disabled = true;
+                btn.innerText = "Enviando...";
+            }
+        
+            try {
+                const res = await fetch("https://formsubmit.co/ajax/scienergia.ai.research@gmail.com", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: JSON.stringify(data)
+                });
+        
+                if (res.ok) {
+                    alert("¡Solicitud enviada con éxito! Te responderemos en menos de 24 horas hábiles.");
+                    form.reset();
+                } else {
+                    alert("No se pudo enviar la solicitud. Por favor, escríbenos por WhatsApp.");
+                }
+            } catch (error) {
+                alert("Error de conexión. Inténtalo de nuevo o contáctanos por WhatsApp.");
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = originalHTML;
+                }
+            }
         }
 
         function toggleMobileMenu(forceState) {

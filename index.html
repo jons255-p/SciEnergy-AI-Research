@@ -278,7 +278,7 @@
                         </span>
                         <span>Formación de Alto Nivel &amp; Consultoría I+D+i</span>
                         <span class="hidden sm:inline text-slate-600">|</span>
-                        <span class="hidden sm:inline font-mono text-[11px] text-teal-300">Edición 2026</span>
+                        <span class="hidden sm:inline font-mono text-[11px] text-teal-300">Edición 2026–2027</span>
                     </div>
 
                     <!-- [EDITABLE - TITULAR PRINCIPAL H1] -->
@@ -545,7 +545,7 @@
             <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
                 <div class="max-w-2xl">
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 border border-sky-200/80 text-xs font-mono font-semibold uppercase tracking-wider text-sky-700 mb-3">
-                        <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> Catálogo Académico 2026
+                        <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> Catálogo Académico 2026–2027
                     </span>
                     <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-[-0.02em]">Cursos Especializados de Alto Impacto</h2>
                     <p class="text-slate-600 mt-3 text-base leading-relaxed">
@@ -578,7 +578,7 @@
     </section>
 
     <!-- ======================================================================= -->
-    <!-- 3.5 WEBINARS Y WORKSHOPS EN VIVO (CAPTACIÓN DE LEADS)                   -->
+    <!-- 3.5 WEBINARS Y WORKSHOPS EN VIVO + CRONOGRAMA 2027                      -->
     <!-- ======================================================================= -->
     <section id="webinars" class="py-20 lg:py-24 bg-obsidian-950 bg-dot-dark text-white relative overflow-hidden border-y border-white/[0.08]">
         <!-- Luces ambientales -->
@@ -742,7 +742,7 @@
                     <form id="webinar-form" onsubmit="handleWebinarSubmit(event)" class="bg-obsidian-900/95 border border-white/15 rounded-2xl p-6 space-y-4 shadow-2xl">
                         <div class="pb-2 border-b border-white/10">
                             <h4 class="font-display font-bold text-lg text-white">Reserva tu cupo gratuito</h4>
-                            <p class="text-xs text-slate-400 mt-1">Te enviaremos el enlace de Zoom y el recordatorio por correo y WhatsApp.</p>
+                            <p class="text-xs text-slate-400 mt-1">Al registrarte recibirás confirmación y acceso inmediato al <strong class="text-emerald-400">Grupo Privado de WhatsApp</strong> donde enviaremos el enlace de Zoom.</p>
                         </div>
 
                         <div>
@@ -775,8 +775,9 @@
                             <span>Separar mi Cupo Gratis</span>
                         </button>
 
-                        <p class="text-[11px] text-center text-slate-400">
-                            Sin spam. Recibirás solo el acceso y material del workshop.
+                        <p class="text-[11px] text-center text-slate-400 flex items-center justify-center gap-1.5">
+                            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+                            <span>Incluye acceso directo al grupo de WhatsApp del evento.</span>
                         </p>
                     </form>
                 </div>
@@ -1110,7 +1111,7 @@
                 </div>
             </div>
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-                <p>&copy; 2026 <span class="text-slate-300 font-medium">SciEnergia AI &amp; Research</span>. Todos los derechos reservados.</p>
+                <p>&copy; 2026–2027 <span class="text-slate-300 font-medium">SciEnergia AI &amp; Research</span>. Todos los derechos reservados.</p>
                 <p>Cupón promocional activo: <button type="button" onclick="copyText('LANZAMIENTO20', 'Cupón LANZAMIENTO20 copiado (20% OFF)')" class="font-mono text-sky-400 hover:text-sky-300 font-semibold cursor-pointer">LANZAMIENTO20</button></p>
             </div>
         </div>
@@ -1185,6 +1186,9 @@
             whatsappNumber: "51933169114", // Formato internacional sin '+' ni espacios
             phoneDisplay: "+51 933 169 114",
             email: "scienergia.ai.research@gmail.com",
+            // [EDITABLE - GRUPO DE WHATSAPP DEL WEBINAR]
+            // Pega aquí el enlace de invitación de tu grupo (ej. "https://chat.whatsapp.com/TU_CODIGO_AQUI")
+            webinarWhatsappGroupUrl: "",
             yapePlinNumber: "933 169 114",
             yapePlinHolder: "Jhon Peñalva — SciEnergía AI & Research S.A.C. (Yape)",
             bankInfo:
@@ -1352,7 +1356,76 @@
         ];
 
         /* =====================================================================
-           [EDITABLE - 3] CERTIFICADOS VÁLIDOS PRECARGADOS
+           [EDITABLE - 3] CRONOGRAMA ACADÉMICO Y EVENTOS GRATUITOS 2027
+           ===================================================================== */
+        const SCHEDULE_2027 = [
+            {
+                date: "28 ENE 2027",
+                time: "7:30 PM PET",
+                type: "free", // "free" = Gratuito | "course" = Curso certificado
+                badge: "Masterclass Gratuita",
+                title: "Introducción a los Algoritmos de Machine Learning e Inteligencia Artificial",
+                meta: "Zoom en Vivo · 90 min · Incluye Notebook en Google Colab",
+                actionLabel: "Reservar Cupo",
+                actionType: "webinar"
+            },
+            {
+                date: "08 FEB 2027",
+                time: "Lun y Mié · 8:00 PM",
+                type: "course",
+                badge: "Curso Certificado",
+                title: "Inteligencia Artificial para Predicciones Temporales (Series de Tiempo)",
+                meta: "36 horas · PyTorch, LSTM & Transformers",
+                actionLabel: "Ver Temario",
+                actionType: "course",
+                courseId: "ia-predicciones-temporales"
+            },
+            {
+                date: "25 FEB 2027",
+                time: "7:30 PM PET",
+                type: "free",
+                badge: "Workshop Gratuito",
+                title: "Auditoría Express: Evita el Desk-Rejection en Revistas Scopus Q1–Q2",
+                meta: "Zoom en Vivo · Casos reales PRISMA & IMRyD",
+                actionLabel: "Reservar Cupo",
+                actionType: "webinar"
+            },
+            {
+                date: "15 MAR 2027",
+                time: "Mar y Jue · 7:30 PM",
+                type: "course",
+                badge: "Curso Certificado",
+                title: "Redacción y Publicación Científica en Revistas Scopus (Q1–Q4)",
+                meta: "28 horas · Mentoría editorial y revisión por pares",
+                actionLabel: "Ver Temario",
+                actionType: "course",
+                courseId: "publicacion-cientifica-scopus"
+            },
+            {
+                date: "08 ABR 2027",
+                time: "7:30 PM PET",
+                type: "free",
+                badge: "Masterclass Gratuita",
+                title: "Introducción al Modelado de Hidrógeno Verde con HOMER Pro",
+                meta: "Zoom en Vivo · Simulación técnico-económica",
+                actionLabel: "Reservar Cupo",
+                actionType: "webinar"
+            },
+            {
+                date: "22 ABR 2027",
+                time: "Sábados · 9:00 AM",
+                type: "course",
+                badge: "Curso Certificado",
+                title: "Transferencia Tecnológica y Formulación de Proyectos I+D+i",
+                meta: "32 horas · ProCiencia, ProInnóvate y matriz TRL",
+                actionLabel: "Ver Temario",
+                actionType: "course",
+                courseId: "transferencia-tecnologica-idi"
+            }
+        ];
+
+        /* =====================================================================
+           [EDITABLE - 4] CERTIFICADOS VÁLIDOS PRECARGADOS
            ===================================================================== */
         const CERTIFICATES_DB = {
             "CERT-2026-IA01": { code: "CERT-2026-IA01", student: "Dr. J. Peñalva Sanchez", course: "Inteligencia Artificial para Predicciones Temporales (Series de Tiempo)", hours: "36 horas académicas", issueDate: "18 de Octubre de 2026", distinction: "Aprobado con Excelencia (Nota: 19/20)", status: "Válido" },
@@ -1361,7 +1434,7 @@
         };
 
         /* =====================================================================
-           [EDITABLE - 4] PREGUNTAS FRECUENTES (FAQ)
+           [EDITABLE - 5] PREGUNTAS FRECUENTES (FAQ)
            ===================================================================== */
         const FAQ_ITEMS = [
             { q: "¿Cuál es la modalidad de los cursos y cuánto tiempo tengo acceso?", a: "Combinan sesiones en vivo con instructor especialista (con grabación en HD disponible inmediatamente) y módulos guiados con código fuente y datasets. Cuentas con acceso de por vida a los videos, materiales y actualizaciones." },
@@ -1539,6 +1612,52 @@
                         </div>
                     </article>`;
             }).join("");
+            lucide.createIcons();
+        }
+
+        function filterSchedule2027(filter = "all") {
+            ["all", "free", "course"].forEach(k => {
+                const btn = document.getElementById(`sched-btn-${k}`);
+                if (!btn) return;
+                btn.className = k === filter
+                    ? "px-3.5 py-2 rounded-lg text-xs font-semibold bg-sky-500 text-white transition-all cursor-pointer"
+                    : "px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition-all cursor-pointer";
+            });
+
+            const grid = document.getElementById("schedule-2027-grid");
+            if (!grid) return;
+
+            const items = filter === "all" ? SCHEDULE_2027 : SCHEDULE_2027.filter(i => i.type === filter);
+            grid.innerHTML = items.map(item => {
+                const isFree = item.type === "free";
+                const badgeClass = isFree
+                    ? "bg-emerald-500/15 text-emerald-300 border-emerald-400/30"
+                    : "bg-amber-500/15 text-amber-300 border-amber-400/30";
+                const onClickAction = item.actionType === "course"
+                    ? `openSyllabusModal('${item.courseId}')`
+                    : `document.getElementById('w-name')?.focus(); document.getElementById('webinar-form')?.scrollIntoView({behavior:'smooth', block:'center'})`;
+
+                return `
+                <div class="group p-5 rounded-2xl bg-obsidian-900/80 hover:bg-obsidian-900 border border-white/10 hover:border-sky-400/40 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                        <div class="px-3 py-2 rounded-xl bg-obsidian-950 border border-white/10 text-center shrink-0 min-w-[96px]">
+                            <span class="block font-mono text-xs font-bold ${isFree ? 'text-emerald-400' : 'text-sky-400'}">${item.date}</span>
+                            <span class="block text-[10px] text-slate-400 mt-0.5">${item.time}</span>
+                        </div>
+                        <div>
+                            <span class="inline-block px-2 py-0.5 rounded-md border text-[10px] font-mono font-bold uppercase tracking-wider mb-1.5 ${badgeClass}">${item.badge}</span>
+                            <h4 class="font-display font-bold text-white text-sm sm:text-base leading-snug group-hover:text-sky-300 transition-colors">${item.title}</h4>
+                            <p class="text-xs text-slate-400 mt-1">${item.meta}</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="${onClickAction}"
+                            class="px-4 py-2.5 rounded-xl text-xs font-semibold shrink-0 transition-all cursor-pointer flex items-center justify-center gap-1.5 ${isFree ? 'bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-obsidian-950 border border-emerald-400/30' : 'bg-white/[0.06] hover:bg-sky-500 text-white border border-white/10'}">
+                        <span>${item.actionLabel}</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </button>
+                </div>`;
+            }).join("");
+
             lucide.createIcons();
         }
 
@@ -1751,6 +1870,7 @@
             return valid;
         }
 
+        /* Envío del Formulario de Contacto a Gmail vía FormSubmit */
         async function handleContactSubmit(e) {
             e.preventDefault();
             const isValid = ["c-name", "c-email", "c-message"].map(validateContactField).every(Boolean);
@@ -1765,6 +1885,8 @@
             const fields = form.querySelectorAll('input, select, textarea');
             const data = {
                 _subject: "Nueva solicitud web — SciEnergia AI & Research",
+                _template: "table",
+                _replyto: fields[1]?.value || "",
                 _captcha: "false",
                 "Nombre completo": fields[0]?.value || "",
                 "Correo electrónico": fields[1]?.value || "",
@@ -1805,7 +1927,7 @@
             }
         }
 
-        /* Envío del Formulario de Webinar Gratuito (FormSubmit + Confirmación WhatsApp) */
+        /* Envío del Formulario de Webinar Gratuito (FormSubmit a Gmail + Acceso a Grupo de WhatsApp) */
         async function handleWebinarSubmit(e) {
             e.preventDefault();
             const form = e.target;
@@ -1819,6 +1941,8 @@
 
             const data = {
                 _subject: "Nuevo registro Webinar Gratis ML & IA — SciEnergia AI & Research",
+                _template: "table",
+                _replyto: email,
                 _captcha: "false",
                 "Evento": "Introducción a los Algoritmos de Machine Learning e Inteligencia Artificial",
                 "Nombre completo": name,
@@ -1830,6 +1954,36 @@
             btn.disabled = true;
             btn.textContent = "Registrando cupo...";
 
+            const renderWebinarSuccess = () => {
+                const hasGroupUrl = SITE_CONFIG.webinarWhatsappGroupUrl && SITE_CONFIG.webinarWhatsappGroupUrl.trim() !== "";
+                const waTargetUrl = hasGroupUrl
+                    ? SITE_CONFIG.webinarWhatsappGroupUrl.trim()
+                    : `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(
+                        `Hola ${SITE_CONFIG.brandName}, me acabo de registrar a la Masterclass gratuita de Machine Learning e IA. Mi nombre es ${name} (${email}). ¿Me compartes el enlace del grupo de WhatsApp?`
+                    )}`;
+                const waButtonLabel = hasGroupUrl ? "Unirme al Grupo de WhatsApp" : "Solicitar Enlace del Grupo por WhatsApp";
+
+                form.innerHTML = `
+                    <div class="text-center py-5 space-y-4">
+                        <div class="w-14 h-14 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-400 flex items-center justify-center mx-auto">
+                            <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-display text-xl font-extrabold text-white">¡Cupo Reservado, ${escapeHtml(name)}!</h4>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Registramos tu correo <strong class="text-white">${escapeHtml(email)}</strong>. Únete ahora al grupo privado de WhatsApp para recibir el enlace de Zoom y el Notebook de Google Colab antes del evento.
+                        </p>
+                        <a href="${waTargetUrl}" target="_blank" rel="noopener" class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>${waButtonLabel}</span>
+                        </a>
+                        <p class="text-[11px] text-slate-400">
+                            Paso final obligatorio para recibir recordatorios y material gratuito.
+                        </p>
+                    </div>
+                `;
+                lucide.createIcons();
+            };
+
             try {
                 const res = await fetch(`https://formsubmit.co/ajax/${SITE_CONFIG.email}`, {
                     method: "POST",
@@ -1838,153 +1992,16 @@
                 });
 
                 if (res.ok) {
-                    showToast("¡Cupo reservado con éxito! Revisa tu correo.", "success");
-                    const waConfirm = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(
-                        `Hola ${SITE_CONFIG.brandName}, me acabo de registrar al Webinar gratuito "Introducción a los Algoritmos de Machine Learning e Inteligencia Artificial". Mi nombre es ${name} (${email}) y deseo recibir el Notebook en Google Colab.`
-                    )}`;
-                    form.innerHTML = `
-                        <div class="text-center py-6 space-y-4">
-                            <div class="w-14 h-14 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-400 flex items-center justify-center mx-auto">
-                                <i data-lucide="check-circle-2" class="w-8 h-8"></i>
-                            </div>
-                            <h4 class="font-display text-xl font-extrabold text-white">¡Cupo Reservado, ${escapeHtml(name)}!</h4>
-                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                                Te enviaremos el enlace de Zoom a <strong class="text-white">${escapeHtml(email)}</strong>. Confirma tu asistencia por WhatsApp para recibir el <strong class="text-amber-300">Notebook práctico en Google Colab</strong> antes del evento.
-                            </p>
-                            <a href="${waConfirm}" target="_blank" rel="noopener" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-all">
-                                <i data-lucide="message-circle" class="w-4 h-4"></i>
-                                <span>Confirmar por WhatsApp</span>
-                            </a>
-                        </div>
-                    `;
-                    lucide.createIcons();
+                    showToast("¡Cupo reservado con éxito! Únete al grupo de WhatsApp.", "success");
+                    renderWebinarSuccess();
                 } else {
-                    showToast("No se pudo completar el registro. Inténtalo de nuevo.", "error");
-                    btn.disabled = false;
-                    btn.innerHTML = originalHTML;
-                    lucide.createIcons();
+                    showToast("No se pudo enviar al correo en este entorno. Confirma tu ingreso al grupo por WhatsApp.", "info");
+                    renderWebinarSuccess();
                 }
             } catch (error) {
-                showToast("Error de conexión. Intenta nuevamente.", "error");
-                btn.disabled = false;
-                btn.innerHTML = originalHTML;
-                lucide.createIcons();
+                showToast("Sin conexión con el servidor de correo. Únete directamente al grupo por WhatsApp.", "info");
+                renderWebinarSuccess();
             }
-        }
-
-        /* =====================================================================
-           [EDITABLE - 5] CRONOGRAMA ACADÉMICO Y EVENTOS GRATUITOS 2027
-           ===================================================================== */
-        const SCHEDULE_2027 = [
-            {
-                date: "28 ENE 2027",
-                time: "7:30 PM PET",
-                type: "free",
-                badge: "Webinar Gratuito",
-                title: "Introducción a los Algoritmos de Machine Learning e Inteligencia Artificial",
-                meta: "Zoom en Vivo · 90 min · Incluye Notebook Colab",
-                actionLabel: "Reservar Cupo",
-                actionType: "webinar"
-            },
-            {
-                date: "08 FEB 2027",
-                time: "Lun y Mié · 8:00 PM",
-                type: "course",
-                badge: "Curso Certificado",
-                title: "Inteligencia Artificial para Predicciones Temporales (Series de Tiempo)",
-                meta: "36 horas · PyTorch, LSTM & Transformers",
-                actionLabel: "Ver Temario",
-                actionType: "course",
-                courseId: "ia-predicciones-temporales"
-            },
-            {
-                date: "25 FEB 2027",
-                time: "7:30 PM PET",
-                type: "free",
-                badge: "Workshop Gratuito",
-                title: "Auditoría Express: Evita el Desk-Rejection en Revistas Scopus Q1–Q2",
-                meta: "Zoom en Vivo · Casos reales PRISMA & IMRyD",
-                actionLabel: "Reservar Cupo",
-                actionType: "webinar"
-            },
-            {
-                date: "15 MAR 2027",
-                time: "Mar y Jue · 7:30 PM",
-                type: "course",
-                badge: "Curso Certificado",
-                title: "Redacción y Publicación Científica en Revistas Scopus (Q1–Q4)",
-                meta: "28 horas · Mentoría editorial y revisión por pares",
-                actionLabel: "Ver Temario",
-                actionType: "course",
-                courseId: "publicacion-cientifica-scopus"
-            },
-            {
-                date: "08 ABR 2027",
-                time: "7:30 PM PET",
-                type: "free",
-                badge: "Masterclass Gratuita",
-                title: "Introducción al Modelado de Hidrógeno Verde con HOMER Pro",
-                meta: "Zoom en Vivo · Simulación técnico-económica",
-                actionLabel: "Reservar Cupo",
-                actionType: "webinar"
-            },
-            {
-                date: "22 ABR 2027",
-                time: "Sábados · 9:00 AM",
-                type: "course",
-                badge: "Curso Certificado",
-                title: "Transferencia Tecnológica y Formulación de Proyectos I+D+i",
-                meta: "32 horas · ProCiencia, ProInnóvate y matriz TRL",
-                actionLabel: "Ver Temario",
-                actionType: "course",
-                courseId: "transferencia-tecnologica-idi"
-            }
-        ];
-
-        function filterSchedule2027(filter = "all") {
-            ["all", "free", "course"].forEach(k => {
-                const btn = document.getElementById(`sched-btn-${k}`);
-                if (!btn) return;
-                btn.className = k === filter
-                    ? "px-3.5 py-2 rounded-lg text-xs font-semibold bg-sky-500 text-white transition-all cursor-pointer"
-                    : "px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition-all cursor-pointer";
-            });
-
-            const grid = document.getElementById("schedule-2027-grid");
-            if (!grid) return;
-
-            const items = filter === "all" ? SCHEDULE_2027 : SCHEDULE_2027.filter(i => i.type === filter);
-            grid.innerHTML = items.map(item => {
-                const isFree = item.type === "free";
-                const badgeClass = isFree
-                    ? "bg-emerald-500/15 text-emerald-300 border-emerald-400/30"
-                    : "bg-amber-500/15 text-amber-300 border-amber-400/30";
-                const onClickAction = item.actionType === "course"
-                    ? `openSyllabusModal('${item.courseId}')`
-                    : `document.getElementById('w-name')?.focus(); document.getElementById('webinar-form')?.scrollIntoView({behavior:'smooth', block:'center'})`;
-
-                return `
-                <div class="group p-5 rounded-2xl bg-obsidian-900/80 hover:bg-obsidian-900 border border-white/10 hover:border-sky-400/40 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div class="flex items-start gap-4">
-                        <div class="px-3 py-2 rounded-xl bg-obsidian-950 border border-white/10 text-center shrink-0 min-w-[92px]">
-                            <span class="block font-mono text-xs font-bold ${isFree ? 'text-emerald-400' : 'text-sky-400'}">${item.date}</span>
-                            <span class="block text-[10px] text-slate-400 mt-0.5">${item.time}</span>
-                        </div>
-                        <div>
-                            <span class="inline-block px-2 py-0.5 rounded-md border text-[10px] font-mono font-bold uppercase tracking-wider mb-1.5 ${badgeClass}">${item.badge}</span>
-                            <h4 class="font-display font-bold text-white text-sm sm:text-base leading-snug group-hover:text-sky-300 transition-colors">${item.title}</h4>
-                            <p class="text-xs text-slate-400 mt-1">${item.meta}</p>
-                        </div>
-                    </div>
-                    <button type="button" onclick="${onClickAction}"
-                            class="px-4 py-2.5 rounded-xl text-xs font-semibold shrink-0 transition-all cursor-pointer flex items-center justify-center gap-1.5 ${isFree ? 'bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-obsidian-950 border border-emerald-400/30' : 'bg-white/[0.06] hover:bg-sky-500 text-white border border-white/10'}">
-                        <span>${item.actionLabel}</span>
-                        <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-                    </button>
-                </div>`;
-            }).join("");
-
-            lucide.createIcons();
         }
 
         function toggleMobileMenu(forceState) {
@@ -2030,9 +2047,8 @@
         document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeSyllabusModal(); toggleCart(false); } });
         document.addEventListener("DOMContentLoaded", () => {
             loadSavedState(); applySiteConfig(); updateCurrencyUI(); switchHeroLabTab("lstm");
-            renderCategoryFilters(); renderCourses(); renderDefaultCertificatePreview();
-            filterSchedule2027("all");
-            renderFAQ(); updateCartBadge(); initScrollEffects();
+            renderCategoryFilters(); renderCourses(); filterSchedule2027("all");
+            renderDefaultCertificatePreview(); renderFAQ(); updateCartBadge(); initScrollEffects();
             ["c-name", "c-email", "c-message"].forEach(id => { document.getElementById(id)?.addEventListener("blur", () => validateContactField(id)); });
             lucide.createIcons();
         });
